@@ -4,6 +4,15 @@
         <title>AgentLoop</title>
         <item>
             <title>1.0</title>
+            <pubDate>Sat, 28 Nov 2026 02:02:13 -0800</pubDate>
+            <link>https://jakevo.github.io/agentloop/</link>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/jakevo/agentloop/releases/download/mac-12/AgentLoop.dmg" length="2367044" type="application/octet-stream" sparkle:edSignature="Tq5Y3x59QCUzYkVZXOd6bzrAh1b4+5YI7naHxoQsVmJOqm2+G+qGoVdrrtg3PBu4ofFitmn1hTBQDKztfd1PCQ=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Sat, 28 Nov 2026 01:48:12 -0800</pubDate>
             <link>https://jakevo.github.io/agentloop/</link>
             <sparkle:version>11</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/jakevo/agentloop/releases/download/mac-10/AgentLoop.dmg" length="2371702" type="application/octet-stream" sparkle:edSignature="HDGBEtoa1bw33Bqydc5uT4L+QJrki/g6fW9GF2pt0W5CQUqnXUdUCJZ9eOKSSF+XCxtBtr0mjOX/wMNHxxbvDA=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Sat, 28 Nov 2026 01:03:40 -0800</pubDate>
-            <link>https://jakevo.github.io/agentloop/</link>
-            <sparkle:version>9</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/jakevo/agentloop/releases/download/mac-9/AgentLoop.dmg" length="2367531" type="application/octet-stream" sparkle:edSignature="8nYwxl4eTHi0UEDFHV6g1pHnBIDqMR6yrjvUWFL3XWnXgXV62j5D/U3occnnG/+IoRvnNKmu1skr2W0wUnJgDQ=="/>
         </item>
     </channel>
 </rss>
