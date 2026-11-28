@@ -4,6 +4,15 @@
         <title>AgentLoop</title>
         <item>
             <title>1.0</title>
+            <pubDate>Sat, 28 Nov 2026 00:45:46 -0800</pubDate>
+            <link>https://jakevo.github.io/agentloop/</link>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/jakevo/agentloop/releases/download/mac-7/AgentLoop.dmg" length="2367618" type="application/octet-stream" sparkle:edSignature="hGmmn4H+AEyYP5rTMDd6dhssAif+3N8O3AwDavFTkRTtRBQJi0k+H0CoIObZ5cToBdQQMyegh6G0so56mqmcDQ=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Sat, 28 Nov 2026 00:32:10 -0800</pubDate>
             <link>https://jakevo.github.io/agentloop/</link>
             <sparkle:version>6</sparkle:version>
