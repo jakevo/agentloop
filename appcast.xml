@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>AgentLoop</title>
+        <item>
+            <title>1.0</title>
+            <pubDate>Sat, 28 Nov 2026 00:32:10 -0800</pubDate>
+            <link>https://jakevo.github.io/agentloop/</link>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/jakevo/agentloop/releases/download/mac-6/AgentLoop.dmg" length="2360780" type="application/octet-stream" sparkle:edSignature="vVXhrQzgQW89jk33jrluRTQnrQ0DjBlcTkLvGsStoyhYoHMXkYjc13aXXPVJ/qtdoocdVLitIRcy1r12ksasDQ=="/>
+        </item>
+    </channel>
+</rss>
